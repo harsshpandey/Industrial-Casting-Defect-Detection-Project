@@ -1,0 +1,31 @@
+# Industrial Casting Defect Detection Project Requirements
+# Core dependencies for image processing, machine learning, and deep learning
+
+# Computer Vision and Image Processing
+opencv-python>=4.5.0
+scikit-image>=0.18.0
+Pillow>=8.0.0
+
+# Scientific Computing and Data Manipulation
+numpy>=1.19.0
+pandas>=1.3.0
+
+# Machine Learning
+scikit-learn>=1.0.0
+
+# Deep Learning
+tensorflow>=2.8.0
+keras>=2.8.0
+
+# Visualization
+matplotlib>=3.5.0
+seaborn>=0.11.0
+
+# Additional Utilities
+tqdm>=4.60.0
+requests>=2.25.0
+
+# Optional: For better performance
+# tensorflow-gpu>=2.8.0  # Uncomment if you have GPU support
+# opencv-contrib-python>=4.5.0  # Uncomment for additional OpenCV modules
+
